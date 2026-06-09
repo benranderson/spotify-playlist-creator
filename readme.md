@@ -1,6 +1,6 @@
 # Spotify Playlist Creator
 
-Create Spotify playlists from simple text files.
+Create a Spotify playlist from a list of tracks.
 
 ## Setup
 
