@@ -16,13 +16,12 @@ Set the following environment variables:
 uv run playlist.py <tracks_file> [keyword]
 ```
 
-- `tracks_file`: A text file where the first line is the playlist name and each subsequent line is a track to search for
+- `tracks_file`: A text file with one track per line. The file name (without the extension) is used as the playlist name
 - `keyword` (optional): An additional search term appended to each track query (falls back to the original query if no match is found)
 
 ## Track File Format
 
 ```
-My Playlist Name
 Song Title - Artist
 Another Song
 ...
@@ -31,6 +30,6 @@ Another Song
 ## Example
 
 ```
-uv run playlist.py tracks/motown.txt
-uv run playlist.py tracks/henle.txt piano
+uv run playlist.py "tracks/Motown Anthology.txt"
+uv run playlist.py "tracks/Henle Piano Album.txt" piano
 ```

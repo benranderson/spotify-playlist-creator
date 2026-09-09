@@ -30,9 +30,8 @@ def main():
     sp = spotipy.Spotify(auth_manager=SpotifyOAuth(scope="playlist-modify-public"))
     print(f"Logged in as: {sp.me()['display_name']}")
 
-    lines = tracks_file.read_text().strip().splitlines()
-    playlist_name = lines[0]
-    track_names = lines[1:]
+    playlist_name = tracks_file.stem
+    track_names = tracks_file.read_text().strip().splitlines()
     print(f"Playlist: {playlist_name}")
     print(f"Searching for {len(track_names)} tracks...")
     if keyword:
